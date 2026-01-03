@@ -1,0 +1,132 @@
+.blue {
+  display: flex;
+  flex-direction: column;
+  background: #020024;
+  background: linear-gradient(
+    90deg,
+    rgba(2, 0, 36, 1) 0%,
+    rgba(9, 9, 121, 1) 35%,
+    rgba(0, 212, 255, 1) 100%
+  );
+  width: 100vw;
+  border-bottom-left-radius: 200px;
+  border-bottom-right-radius: 200px;
+  height: 1000px;
+  color: white;
+}
+.toplg {
+  display: flex;
+  justify-content: space-between;
+  margin-left: 800px;
+}
+.lg {
+  display: flex;
+  align-items: center;
+}
+.top1 {
+  display: flex;
+  gap: 40px;
+  margin-right: 800px;
+  align-items: center;
+}
+.bichg1 {
+  margin-top: 180px;
+  margin-left: 800px;
+}
+.bichg2 {
+  margin-left: 800px;
+}
+.bichg3 {
+  margin-top: 40px;
+  margin-left: 800px;
+}
+.srch {
+  margin-top: 120px;
+  display: flex;
+  margin-left: 800px;
+}
+.bot {
+  display: flex;
+  gap: 30px;
+  justify-content: center;
+  margin: 40px;
+  color: black;
+}
+.durv {
+  background-color: white;
+  border-radius: 50px;
+  width: 300px;
+  height: 210px;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  box-shadow: 0 5px 5px black;
+}
+.vd {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background: #2a7b9b;
+  background: linear-gradient(
+    90deg,
+    rgba(42, 123, 155, 1) 0%,
+    rgba(87, 199, 133, 1) 50%,
+    rgba(237, 221, 83, 1) 100%
+  );
+  width: 100px;
+  height: 100px;
+  border-radius: 100%;
+}
+.view {
+  background: #020024;
+  background: linear-gradient(
+    90deg,
+    rgba(2, 0, 36, 1) 0%,
+    rgba(9, 9, 121, 1) 35%,
+    rgba(0, 212, 255, 1) 100%
+  );
+  color: white;
+  width: 150px;
+  height: 80px;
+  justify-content: center;
+  display: flex;
+  align-items: center;
+  border-radius: 40px;
+}
+.v {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+
+  width: 100vw;
+}
+.mf {
+  margin-top: 120px;
+  color: red;
+  margin-right: 44vw;
+
+  display: flex;
+  justify-content: center;
+}
+.fm {
+  margin-right: 34vw;
+
+  display: flex;
+  justify-content: center;
+}
+.assin {
+  background-color: rgb(233, 233, 233);
+  width: 320px;
+  height: 300px;
+  border-radius: 30px;
+}
+.doorh1 {
+  display: flex;
+  gap: 35px;
+  justify-content: center;
+}
+.sas {
+  border-radius: 30px;
+  width: 320px;
+}
